@@ -1,0 +1,40 @@
+{
+  "target": "cpu",
+  "device": "AMD Ryzen 7 250 w/ Radeon 780M Graphics",
+  "shape": [
+    33,
+    67,
+    49
+  ],
+  "precision": "fp32",
+  "strategy": "exhaustive",
+  "predictor": null,
+  "selected": {
+    "id": "B128T1",
+    "tile": 128,
+    "threads": 1,
+    "kind": "blocked",
+    "latency_us": 14.06153125,
+    "q25_us": 13.58134375,
+    "q75_us": 21.0483046875,
+    "samples_us": [
+      23.259203125,
+      23.11909375,
+      18.977515625,
+      13.5753125,
+      14.06153125,
+      13.587375,
+      13.435359375
+    ],
+    "repeats_per_sample": 64,
+    "max_abs_error": 6.867783369557401e-06,
+    "correct": true
+  },
+  "candidates": 16,
+  "setup_ms": 11.87815400044201,
+  "tuning_ms": 291.48375999648124,
+  "independent_latency_us": 14.33328125,
+  "correct": true,
+  "transfers_included": false,
+  "timing_note": "CPU native execution; GPU warm graph sequence. No cross-precision speed ratio."
+}

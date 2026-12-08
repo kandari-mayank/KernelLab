@@ -1,0 +1,2 @@
+logical CPUs=8 ISA mask (AVX2,FMA,AVX512F)=7
+PASS standalone FP64-reference self-test

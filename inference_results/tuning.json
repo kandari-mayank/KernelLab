@@ -1,0 +1,750 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "seed": 43,
+  "cases": [
+    {
+      "shape": [
+        32,
+        256,
+        128
+      ],
+      "layout": "transposed",
+      "dtype": "fp16",
+      "oracle": "C01",
+      "score_latencies_us": {
+        "C03": 2.0260000601410866,
+        "C01": 1.8560000462457538,
+        "C11": 6.564000155776739,
+        "C04": 2.5210001040250063,
+        "C12": 9.690999984741211,
+        "C02": 2.2640000097453594,
+        "C10": 5.880999844521284,
+        "C09": 3.2079999800771475,
+        "C05": 2.217999892309308,
+        "C06": 3.9240000769495964,
+        "C08": 6.459000054746866,
+        "C07": 5.382000003010035
+      },
+      "strategies": [
+        {
+          "strategy": "forest",
+          "selected": "C01",
+          "candidates": 3,
+          "tuning_wall_ms": 2679.439564999484,
+          "predicted_us": {
+            "C01": 2.396539296700801,
+            "C02": 2.4222014891527768,
+            "C03": 2.9127446404731496,
+            "C04": 3.1847528620809955,
+            "C05": 2.7007367750134073,
+            "C06": 3.71433242107335,
+            "C07": 3.4084914185418023,
+            "C08": 3.2205463670864005,
+            "C09": 3.062239072206556,
+            "C10": 4.234221173896572,
+            "C11": 4.813485415635631,
+            "C12": 7.8856797250669555
+          },
+          "trials": [
+            {
+              "config_id": "C01",
+              "latency_us": 3.2850001007318497,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 5.115000065416098,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 5.646999925374985,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 7908.168070996908,
+          "score_us": 1.8560000462457538,
+          "regret_pct": 0.0,
+          "speedup_vs_fixed": 1.3582974359965072
+        },
+        {
+          "strategy": "exhaustive",
+          "selected": "C05",
+          "candidates": 12,
+          "tuning_wall_ms": 4729.491431000497,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C01",
+              "latency_us": 6.111999973654747,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 2.2899999748915434,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C03",
+              "latency_us": 3.1250000465661287,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C08",
+              "latency_us": 3.082999959588051,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C06",
+              "latency_us": 4.098999779671431,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C09",
+              "latency_us": 3.2649999484419823,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C07",
+              "latency_us": 3.386999946087599,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C12",
+              "latency_us": 8.290000259876251,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C04",
+              "latency_us": 2.4399999529123306,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C10",
+              "latency_us": 5.807999987155199,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 2.896999940276146,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C11",
+              "latency_us": 4.918999969959259,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 8919.580516001588,
+          "score_us": 2.217999892309308,
+          "regret_pct": 19.504301564851456,
+          "speedup_vs_fixed": 1.136609660246748
+        },
+        {
+          "strategy": "random",
+          "selected": "C01",
+          "candidates": 3,
+          "tuning_wall_ms": 2443.8123690015345,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C01",
+              "latency_us": 1.6690000193193555,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 2.2869999520480633,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C03",
+              "latency_us": 2.2589999716728926,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 7048.654099999112,
+          "score_us": 1.8560000462457538,
+          "regret_pct": 0.0,
+          "speedup_vs_fixed": 1.3582974359965072
+        },
+        {
+          "strategy": "fixed",
+          "selected": "C04",
+          "candidates": 1,
+          "tuning_wall_ms": 1853.145940000104,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C04",
+              "latency_us": 2.53800000064075,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6476.382160999492,
+          "score_us": 2.5210001040250063,
+          "regret_pct": 35.82974359965072,
+          "speedup_vs_fixed": 1.0
+        }
+      ]
+    },
+    {
+      "shape": [
+        32,
+        64,
+        256
+      ],
+      "layout": "transposed",
+      "dtype": "fp16",
+      "oracle": "C05",
+      "score_latencies_us": {
+        "C08": 5.284000188112259,
+        "C01": 4.217000212520361,
+        "C12": 13.913000002503395,
+        "C02": 2.7840000111609697,
+        "C03": 3.0690000858157873,
+        "C07": 4.45199990645051,
+        "C04": 7.143999915570021,
+        "C11": 8.496000431478024,
+        "C06": 5.197000224143267,
+        "C09": 4.585999995470047,
+        "C05": 2.767000114545226,
+        "C10": 7.728999946266413
+      },
+      "strategies": [
+        {
+          "strategy": "random",
+          "selected": "C07",
+          "candidates": 3,
+          "tuning_wall_ms": 2309.171746001084,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C07",
+              "latency_us": 4.57199988886714,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C09",
+              "latency_us": 5.162000190466642,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C11",
+              "latency_us": 8.280999958515167,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6575.327352002205,
+          "score_us": 4.45199990645051,
+          "regret_pct": 60.896267515414415,
+          "speedup_vs_fixed": 1.6046720722565757
+        },
+        {
+          "strategy": "fixed",
+          "selected": "C04",
+          "candidates": 1,
+          "tuning_wall_ms": 1871.2338759978593,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C04",
+              "latency_us": 7.178999949246645,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 5823.368327000935,
+          "score_us": 7.143999915570021,
+          "regret_pct": 158.18574701230838,
+          "speedup_vs_fixed": 1.0
+        },
+        {
+          "strategy": "forest",
+          "selected": "C02",
+          "candidates": 3,
+          "tuning_wall_ms": 2111.2975830001233,
+          "predicted_us": {
+            "C01": 2.818680750780418,
+            "C02": 2.9025687672391043,
+            "C03": 3.3654031842907948,
+            "C04": 3.7608582994982815,
+            "C05": 3.2318445529608635,
+            "C06": 4.712109935182522,
+            "C07": 4.4000289500348835,
+            "C08": 4.405621837605829,
+            "C09": 4.145090585287954,
+            "C10": 6.029259960887686,
+            "C11": 6.685748359746033,
+            "C12": 27.033265996604708
+          },
+          "trials": [
+            {
+              "config_id": "C01",
+              "latency_us": 3.579000011086464,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 2.867999952286482,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 3.9750002324581146,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6605.605541000841,
+          "score_us": 2.7840000111609697,
+          "regret_pct": 0.6143800474159855,
+          "speedup_vs_fixed": 2.566091913408745
+        },
+        {
+          "strategy": "exhaustive",
+          "selected": "C01",
+          "candidates": 12,
+          "tuning_wall_ms": 4269.128331001411,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C07",
+              "latency_us": 4.712000023573637,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C09",
+              "latency_us": 4.616999998688698,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C11",
+              "latency_us": 7.420000154525042,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 6.422999780625105,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C03",
+              "latency_us": 3.512999974191189,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C04",
+              "latency_us": 3.9679999463260174,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C10",
+              "latency_us": 8.646000176668167,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C08",
+              "latency_us": 5.429999902844429,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C01",
+              "latency_us": 2.5939999613910913,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C12",
+              "latency_us": 15.212000347673893,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 2.7729999274015427,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C06",
+              "latency_us": 5.107999779284,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 8459.391329997743,
+          "score_us": 4.217000212520361,
+          "regret_pct": 52.403326272122385,
+          "speedup_vs_fixed": 1.6940952230354025
+        }
+      ]
+    },
+    {
+      "shape": [
+        128,
+        256,
+        128
+      ],
+      "layout": "transposed",
+      "dtype": "fp16",
+      "oracle": "C01",
+      "score_latencies_us": {
+        "C07": 3.6230001132935286,
+        "C09": 6.889000069350004,
+        "C01": 2.0800000056624413,
+        "C08": 3.665999975055456,
+        "C10": 5.421000067144632,
+        "C06": 3.6329999566078186,
+        "C03": 2.099999925121665,
+        "C04": 5.781999789178371,
+        "C12": 10.625000111758709,
+        "C11": 5.530999973416328,
+        "C02": 3.092000028118491,
+        "C05": 2.5949999690055847
+      },
+      "strategies": [
+        {
+          "strategy": "fixed",
+          "selected": "C04",
+          "candidates": 1,
+          "tuning_wall_ms": 1786.1583129997598,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C04",
+              "latency_us": 2.5569999124854803,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 5741.131006001524,
+          "score_us": 5.781999789178371,
+          "regret_pct": 177.98075833835932,
+          "speedup_vs_fixed": 1.0
+        },
+        {
+          "strategy": "exhaustive",
+          "selected": "C01",
+          "candidates": 12,
+          "tuning_wall_ms": 4626.712634002615,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C05",
+              "latency_us": 2.6340000331401825,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C07",
+              "latency_us": 3.664999967440963,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C08",
+              "latency_us": 6.333000026643276,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C12",
+              "latency_us": 9.060000069439411,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 2.437999937683344,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C03",
+              "latency_us": 2.2750000935047865,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C11",
+              "latency_us": 5.708000157028437,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C01",
+              "latency_us": 2.1720000077039003,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C09",
+              "latency_us": 3.8640000857412815,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C10",
+              "latency_us": 5.303999874740839,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C04",
+              "latency_us": 2.6149998884648085,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C06",
+              "latency_us": 3.6460000555962324,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 8447.829704000469,
+          "score_us": 2.0800000056624413,
+          "regret_pct": 0.0,
+          "speedup_vs_fixed": 2.7798075833835934
+        },
+        {
+          "strategy": "random",
+          "selected": "C05",
+          "candidates": 3,
+          "tuning_wall_ms": 2484.5235729990236,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C05",
+              "latency_us": 2.560999942943454,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C07",
+              "latency_us": 5.117000080645084,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C08",
+              "latency_us": 5.737000145018101,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6626.770893999492,
+          "score_us": 2.5949999690055847,
+          "regret_pct": 24.759613554862735,
+          "speedup_vs_fixed": 2.2281309665656988
+        },
+        {
+          "strategy": "forest",
+          "selected": "C01",
+          "candidates": 3,
+          "tuning_wall_ms": 2087.757238001359,
+          "predicted_us": {
+            "C01": 3.007578210151172,
+            "C02": 2.919723999541601,
+            "C03": 2.744910424086375,
+            "C04": 3.5897754246510143,
+            "C05": 3.219927830460841,
+            "C06": 4.856274237941313,
+            "C07": 4.163903903161399,
+            "C08": 4.2331936852805905,
+            "C09": 3.9015214615136613,
+            "C10": 6.0605155705482865,
+            "C11": 6.590131979409184,
+            "C12": 11.629469821190138
+          },
+          "trials": [
+            {
+              "config_id": "C03",
+              "latency_us": 3.0580000020563602,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 5.681999959051609,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C01",
+              "latency_us": 2.283999929204583,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6029.67605899903,
+          "score_us": 2.0800000056624413,
+          "regret_pct": 0.0,
+          "speedup_vs_fixed": 2.7798075833835934
+        }
+      ]
+    },
+    {
+      "shape": [
+        128,
+        64,
+        256
+      ],
+      "layout": "transposed",
+      "dtype": "fp16",
+      "oracle": "C05",
+      "score_latencies_us": {
+        "C03": 4.182000178843737,
+        "C12": 13.850999996066093,
+        "C10": 7.792000193148851,
+        "C06": 5.241999868303537,
+        "C02": 5.330000072717667,
+        "C08": 5.4709999822080135,
+        "C05": 2.8719999827444553,
+        "C11": 7.927999831736088,
+        "C01": 3.727999981492758,
+        "C07": 5.23399980738759,
+        "C04": 4.083000123500824,
+        "C09": 5.423999857157469
+      },
+      "strategies": [
+        {
+          "strategy": "forest",
+          "selected": "C01",
+          "candidates": 3,
+          "tuning_wall_ms": 2180.509139001515,
+          "predicted_us": {
+            "C01": 3.049808103383985,
+            "C02": 3.2334979846246332,
+            "C03": 3.9227998499808594,
+            "C04": 4.859865801708286,
+            "C05": 3.836726228528062,
+            "C06": 6.39109761195098,
+            "C07": 5.668939669631807,
+            "C08": 6.4845274289534895,
+            "C09": 5.84944460638198,
+            "C10": 9.170270948532648,
+            "C11": 9.605423847537883,
+            "C12": 37.64524974302506
+          },
+          "trials": [
+            {
+              "config_id": "C01",
+              "latency_us": 2.572000026702881,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C02",
+              "latency_us": 2.8699999675154686,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 3.0449999030679464,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6281.95092399983,
+          "score_us": 3.727999981492758,
+          "regret_pct": 29.805014063068235,
+          "speedup_vs_fixed": 1.09522536045344
+        },
+        {
+          "strategy": "exhaustive",
+          "selected": "C02",
+          "candidates": 12,
+          "tuning_wall_ms": 4448.537047999707,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C02",
+              "latency_us": 2.8619999065995216,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C07",
+              "latency_us": 4.848000127822161,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C01",
+              "latency_us": 4.6640001237392426,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C04",
+              "latency_us": 4.346000030636787,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C03",
+              "latency_us": 3.065000055357814,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C05",
+              "latency_us": 2.983999904245138,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C11",
+              "latency_us": 7.809999864548445,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C10",
+              "latency_us": 9.251999668776989,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C06",
+              "latency_us": 5.311999935656786,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C09",
+              "latency_us": 5.3449999541044235,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C12",
+              "latency_us": 14.058000408113003,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C08",
+              "latency_us": 5.406000185757875,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 9144.00286199816,
+          "score_us": 5.330000072717667,
+          "regret_pct": 85.58496186425357,
+          "speedup_vs_fixed": 0.7660412885170899
+        },
+        {
+          "strategy": "random",
+          "selected": "C01",
+          "candidates": 3,
+          "tuning_wall_ms": 2042.2589239969966,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C02",
+              "latency_us": 2.9329999815672636,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C07",
+              "latency_us": 5.111999809741974,
+              "max_abs_error": 0.0
+            },
+            {
+              "config_id": "C01",
+              "latency_us": 2.5790000800043344,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 5977.671882999857,
+          "score_us": 3.727999981492758,
+          "regret_pct": 29.805014063068235,
+          "speedup_vs_fixed": 1.09522536045344
+        },
+        {
+          "strategy": "fixed",
+          "selected": "C04",
+          "candidates": 1,
+          "tuning_wall_ms": 1802.9844679986127,
+          "predicted_us": {},
+          "trials": [
+            {
+              "config_id": "C04",
+              "latency_us": 4.191000014543533,
+              "max_abs_error": 0.0
+            }
+          ],
+          "worker_wall_ms": 6120.772578000469,
+          "score_us": 4.083000123500824,
+          "regret_pct": 42.16574331588778,
+          "speedup_vs_fixed": 1.0
+        }
+      ]
+    }
+  ]
+}

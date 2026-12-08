@@ -1,0 +1,5747 @@
+{
+  "policies": [
+    {
+      "architecture": "CPU",
+      "precision": "fp32",
+      "policy": "fixed",
+      "speedup": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "candidates": 1,
+      "total": 16,
+      "tuning_ms": 64.13291650096653,
+      "median_wall_reduction_pct": 94.13948016431817,
+      "candidate_reduction_pct": 93.75
+    },
+    {
+      "architecture": "CPU",
+      "precision": "fp32",
+      "policy": "heuristic",
+      "speedup": 2.100700177527357,
+      "ci95": [
+        1.6803487422348358,
+        2.6398773393288644
+      ],
+      "candidates": 3,
+      "total": 16,
+      "tuning_ms": 176.19273499803967,
+      "median_wall_reduction_pct": 83.89935972515016,
+      "candidate_reduction_pct": 81.25
+    },
+    {
+      "architecture": "CPU",
+      "precision": "fp32",
+      "policy": "random",
+      "speedup": 2.138427557177031,
+      "ci95": [
+        1.5808732125513425,
+        2.733169884084898
+      ],
+      "candidates": 3,
+      "total": 16,
+      "tuning_ms": 188.9072519952606,
+      "median_wall_reduction_pct": 82.73749647100976,
+      "candidate_reduction_pct": 81.25
+    },
+    {
+      "architecture": "CPU",
+      "precision": "fp32",
+      "policy": "exhaustive",
+      "speedup": 2.1798801124340255,
+      "ci95": [
+        1.594477743296454,
+        2.856051789242211
+      ],
+      "candidates": 16,
+      "total": 16,
+      "tuning_ms": 1094.3212940001104,
+      "median_wall_reduction_pct": 0.0,
+      "candidate_reduction_pct": 0.0
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "policy": "fixed",
+      "speedup": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "candidates": 1,
+      "total": 12,
+      "tuning_ms": 14.841522001006524,
+      "median_wall_reduction_pct": 92.06567824124063,
+      "candidate_reduction_pct": 91.66666666666666
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "policy": "forest",
+      "speedup": 1.0597678937608308,
+      "ci95": [
+        0.9835611823123926,
+        1.135434882490038
+      ],
+      "candidates": 3,
+      "total": 12,
+      "tuning_ms": 47.69701300028828,
+      "median_wall_reduction_pct": 74.5010351330308,
+      "candidate_reduction_pct": 75.0
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "policy": "random",
+      "speedup": 1.0136400658467057,
+      "ci95": [
+        0.9773970089336702,
+        1.043618015049819
+      ],
+      "candidates": 3,
+      "total": 12,
+      "tuning_ms": 47.01624649896985,
+      "median_wall_reduction_pct": 74.86497492732406,
+      "candidate_reduction_pct": 75.0
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "policy": "exhaustive",
+      "speedup": 1.097733395632017,
+      "ci95": [
+        1.032334850550544,
+        1.1659816242014607
+      ],
+      "candidates": 12,
+      "total": 12,
+      "tuning_ms": 187.05470300119487,
+      "median_wall_reduction_pct": 0.0,
+      "candidate_reduction_pct": 0.0
+    }
+  ],
+  "gpuTrials": [
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-47",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 161.79800033569336,
+      "tuning_ms": 197.3186639988853,
+      "ranking_ms": null,
+      "speedup": 0.9257840244315754,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "exhaustive",
+      "selected": "C06",
+      "candidates": 12,
+      "latency_us": 161.79800033569336,
+      "tuning_ms": 709.7390420021839,
+      "ranking_ms": null,
+      "speedup": 0.9257840244315754,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-29",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 161.79800033569336,
+      "tuning_ms": 184.67484999928274,
+      "ranking_ms": null,
+      "speedup": 0.9257840244315754,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 149.79000389575958,
+      "tuning_ms": 52.32125600014115,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 135.57399809360504,
+      "tuning_ms": 144.38046499708435,
+      "ranking_ms": null,
+      "speedup": 1.1048579078735976,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "forest",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 144.7329968214035,
+      "tuning_ms": 138.25951000035275,
+      "ranking_ms": null,
+      "speedup": 1.0349402498767872,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 18.749000504612923,
+      "tuning_ms": 45.66998899827013,
+      "ranking_ms": null,
+      "speedup": 1.0763773902364175,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "forest",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 20.385999232530594,
+      "tuning_ms": 51.18628100171918,
+      "ranking_ms": null,
+      "speedup": 0.9899441279529267,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-29",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 17.969999462366104,
+      "tuning_ms": 53.2842820030055,
+      "ranking_ms": null,
+      "speedup": 1.1230384438775776,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 20.181000232696533,
+      "tuning_ms": 16.686467999534216,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 18.749000504612923,
+      "tuning_ms": 191.66134999977658,
+      "ranking_ms": null,
+      "speedup": 1.0763773902364175,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 17.969999462366104,
+      "tuning_ms": 53.46662900046795,
+      "ranking_ms": null,
+      "speedup": 1.1230384438775776,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 9.75400023162365,
+      "tuning_ms": 10.44108299902291,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 9.399999864399433,
+      "tuning_ms": 184.3060350001906,
+      "ranking_ms": null,
+      "speedup": 1.0376596140777534,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 8.539999835193157,
+      "tuning_ms": 50.39132899764809,
+      "ranking_ms": null,
+      "speedup": 1.1421546159084948,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 9.399999864399433,
+      "tuning_ms": 52.99371299770428,
+      "ranking_ms": null,
+      "speedup": 1.0376596140777534,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 9.399999864399433,
+      "tuning_ms": 70.58544800020172,
+      "ranking_ms": null,
+      "speedup": 1.0376596140777534,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 9.821999818086624,
+      "tuning_ms": 81.60491200032993,
+      "ranking_ms": null,
+      "speedup": 0.9930768084175936,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.3689999468624592,
+      "tuning_ms": 27.939005001826445,
+      "ranking_ms": null,
+      "speedup": 1.685902265549397,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "forest",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.3689999468624592,
+      "tuning_ms": 38.80704800030799,
+      "ranking_ms": null,
+      "speedup": 1.685902265549397,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.308000111952424,
+      "tuning_ms": 9.515636000287486,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 1.3689999468624592,
+      "tuning_ms": 127.48726299832924,
+      "ranking_ms": null,
+      "speedup": 1.685902265549397,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-11",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 3.56599991209805,
+      "tuning_ms": 31.736654000269482,
+      "ranking_ms": null,
+      "speedup": 0.6472238274942963,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-47",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 4.517999943345785,
+      "tuning_ms": 28.577286000654567,
+      "ranking_ms": null,
+      "speedup": 0.5108455380464756,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 17.635999247431755,
+      "tuning_ms": 47.546696001518285,
+      "ranking_ms": null,
+      "speedup": 1.0250056636624172,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 21.1970005184412,
+      "tuning_ms": 62.63501400098903,
+      "ranking_ms": null,
+      "speedup": 0.8528092971096004,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 18.076999112963676,
+      "tuning_ms": 17.027449001034256,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 17.635999247431755,
+      "tuning_ms": 50.218529999256134,
+      "ranking_ms": null,
+      "speedup": 1.0250056636624172,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 21.1970005184412,
+      "tuning_ms": 50.75496299832594,
+      "ranking_ms": null,
+      "speedup": 0.8528092971096004,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C03",
+      "candidates": 12,
+      "latency_us": 15.561999753117561,
+      "tuning_ms": 213.65138799956185,
+      "ranking_ms": null,
+      "speedup": 1.161611579472123,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-29",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 8.561999537050724,
+      "tuning_ms": 31.66965000127675,
+      "ranking_ms": null,
+      "speedup": 1.2436347383556663,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 9.941999800503254,
+      "tuning_ms": 153.7551719993644,
+      "ranking_ms": null,
+      "speedup": 1.0710118957679342,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 8.333999663591385,
+      "tuning_ms": 31.082531000720337,
+      "ranking_ms": null,
+      "speedup": 1.2776578454375473,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 9.941999800503254,
+      "tuning_ms": 38.157856000907486,
+      "ranking_ms": null,
+      "speedup": 1.0710118957679342,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 10.648000054061413,
+      "tuning_ms": 12.493114998505916,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 8.561999537050724,
+      "tuning_ms": 36.781293998501496,
+      "ranking_ms": null,
+      "speedup": 1.2436347383556663,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 3.823000006377697,
+      "tuning_ms": 14.210347999323858,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 7.681000046432018,
+      "tuning_ms": 44.75927199746366,
+      "ranking_ms": null,
+      "speedup": 0.4977216486482849,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "exhaustive",
+      "selected": "C03",
+      "candidates": 12,
+      "latency_us": 4.275999963283539,
+      "tuning_ms": 133.687056000781,
+      "ranking_ms": null,
+      "speedup": 0.8940598782049607,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 5.193999968469143,
+      "tuning_ms": 60.719091998180375,
+      "ranking_ms": null,
+      "speedup": 0.736041592142033,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "forest",
+      "selected": "C03",
+      "candidates": 3,
+      "latency_us": 4.275999963283539,
+      "tuning_ms": 44.7040979997837,
+      "ranking_ms": null,
+      "speedup": 0.8940598782049607,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 2.9070000164210796,
+      "tuning_ms": 45.96495499936282,
+      "ranking_ms": null,
+      "speedup": 1.3151014739533233,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 104.59800064563751,
+      "tuning_ms": 165.1137260014366,
+      "ranking_ms": null,
+      "speedup": 1.051282058587756,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 106.2069982290268,
+      "tuning_ms": 151.7213030019775,
+      "ranking_ms": null,
+      "speedup": 1.0353555158934544,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 106.2069982290268,
+      "tuning_ms": 123.48376500085578,
+      "ranking_ms": null,
+      "speedup": 1.0353555158934544,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 118.10199916362762,
+      "tuning_ms": 117.00262199883582,
+      "ranking_ms": null,
+      "speedup": 0.9310765458809838,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 109.45899784564972,
+      "tuning_ms": 517.7129410003545,
+      "ranking_ms": null,
+      "speedup": 1.0045953608854414,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 109.96200144290924,
+      "tuning_ms": 46.06932800015784,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.8360000103712082,
+      "tuning_ms": 31.54421699946397,
+      "ranking_ms": null,
+      "speedup": 1.1683006660275237,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.8360000103712082,
+      "tuning_ms": 29.521227999794064,
+      "ranking_ms": null,
+      "speedup": 1.1683006660275237,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "exhaustive",
+      "selected": "C03",
+      "candidates": 12,
+      "latency_us": 5.659999791532755,
+      "tuning_ms": 129.90566799999215,
+      "ranking_ms": null,
+      "speedup": 0.3789752851496743,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.145000034943223,
+      "tuning_ms": 8.319000000483356,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 6.140999961644411,
+      "tuning_ms": 30.429331000050297,
+      "ranking_ms": null,
+      "speedup": 0.3492916541834408,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "forest",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.8360000103712082,
+      "tuning_ms": 28.62938500038581,
+      "ranking_ms": null,
+      "speedup": 1.1683006660275237,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 15.115000307559967,
+      "tuning_ms": 69.10729599985643,
+      "ranking_ms": null,
+      "speedup": 1.1101554640136717,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-29",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 15.115000307559967,
+      "tuning_ms": 68.79037900216645,
+      "ranking_ms": null,
+      "speedup": 1.1101554640136717,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 14.543999917805195,
+      "tuning_ms": 63.20387499727076,
+      "ranking_ms": null,
+      "speedup": 1.1537403929343713,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 16.780000180006027,
+      "tuning_ms": 18.398541000351543,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 14.543999917805195,
+      "tuning_ms": 44.60179699890432,
+      "ranking_ms": null,
+      "speedup": 1.1537403929343713,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 14.543999917805195,
+      "tuning_ms": 202.3601309992955,
+      "ranking_ms": null,
+      "speedup": 1.1537403929343713,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 6.802999880164862,
+      "tuning_ms": 37.13045899712597,
+      "ranking_ms": null,
+      "speedup": 0.6849919411094184,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 5.679000169038773,
+      "tuning_ms": 40.817953002260765,
+      "ranking_ms": null,
+      "speedup": 0.820566993233603,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 6.802999880164862,
+      "tuning_ms": 53.19018500085804,
+      "ranking_ms": null,
+      "speedup": 0.6849919411094184,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 4.660000093281269,
+      "tuning_ms": 14.076849998673424,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 6.560000125318766,
+      "tuning_ms": 179.83954000010272,
+      "ranking_ms": null,
+      "speedup": 0.7103658543077892,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 4.860999993979931,
+      "tuning_ms": 34.41800199652789,
+      "ranking_ms": null,
+      "speedup": 0.9586505038165833,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 55.14200031757355,
+      "tuning_ms": 387.0996900004684,
+      "ranking_ms": null,
+      "speedup": 0.8784411070128849,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "forest",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 51.48499831557274,
+      "tuning_ms": 71.14149799963343,
+      "ranking_ms": null,
+      "speedup": 0.9408371639632112,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 48.43899980187416,
+      "tuning_ms": 24.903916997573106,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 46.96499928832054,
+      "tuning_ms": 85.37431700096931,
+      "ranking_ms": null,
+      "speedup": 1.0313850854016766,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-29",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 46.96499928832054,
+      "tuning_ms": 81.85422200040193,
+      "ranking_ms": null,
+      "speedup": 1.0313850854016766,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-47",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 50.967998802661896,
+      "tuning_ms": 80.67858299909858,
+      "ranking_ms": null,
+      "speedup": 0.9503806494231896,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 4.993999842554331,
+      "tuning_ms": 33.19248000116204,
+      "ranking_ms": null,
+      "speedup": 0.8578294271648006,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 3.444999922066927,
+      "tuning_ms": 189.80337100219913,
+      "ranking_ms": null,
+      "speedup": 1.2435413994521012,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 3.444999922066927,
+      "tuning_ms": 42.03339599916944,
+      "ranking_ms": null,
+      "speedup": 1.2435413994521012,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 4.284000024199486,
+      "tuning_ms": 10.56872000117437,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 3.191000083461404,
+      "tuning_ms": 27.541667001059977,
+      "ranking_ms": null,
+      "speedup": 1.3425258264338438,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 3.191000083461404,
+      "tuning_ms": 32.96484800011967,
+      "ranking_ms": null,
+      "speedup": 1.3425258264338438,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 1.7770000267773867,
+      "tuning_ms": 147.81754599971464,
+      "ranking_ms": null,
+      "speedup": 1.2166572307147245,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.1619999315589666,
+      "tuning_ms": 9.502933000476332,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-11",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 2.9460000805556774,
+      "tuning_ms": 31.787708001502324,
+      "ranking_ms": null,
+      "speedup": 0.7338763993350496,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "forest",
+      "selected": "C01",
+      "candidates": 3,
+      "latency_us": 1.8309999722987413,
+      "tuning_ms": 28.898221000417834,
+      "ranking_ms": null,
+      "speedup": 1.180775512980849,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.7770000267773867,
+      "tuning_ms": 27.52817399959895,
+      "ranking_ms": null,
+      "speedup": 1.2166572307147245,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.7770000267773867,
+      "tuning_ms": 28.894174996821675,
+      "ranking_ms": null,
+      "speedup": 1.2166572307147245,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 3.911999985575676,
+      "tuning_ms": 32.689779000065755,
+      "ranking_ms": null,
+      "speedup": 1.3067484224414458,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 5.111999809741974,
+      "tuning_ms": 9.58394400004181,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 4.294999875128269,
+      "tuning_ms": 33.11424599814927,
+      "ranking_ms": null,
+      "speedup": 1.1902211777338656,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-29",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 4.294999875128269,
+      "tuning_ms": 34.04360900094616,
+      "ranking_ms": null,
+      "speedup": 1.1902211777338656,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 7.356000132858753,
+      "tuning_ms": 36.143700999673456,
+      "ranking_ms": null,
+      "speedup": 0.6949428653361516,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 4.294999875128269,
+      "tuning_ms": 160.4344610022963,
+      "ranking_ms": null,
+      "speedup": 1.1902211777338656,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C09",
+      "candidates": 12,
+      "latency_us": 105.73700070381165,
+      "tuning_ms": 598.3186369994655,
+      "ranking_ms": null,
+      "speedup": 1.0277575469743754,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 132.32000172138214,
+      "tuning_ms": 123.32132099982118,
+      "ranking_ms": null,
+      "speedup": 0.8212817340843224,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 108.67200046777725,
+      "tuning_ms": 52.47840599986375,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 132.32000172138214,
+      "tuning_ms": 155.25702300146804,
+      "ranking_ms": null,
+      "speedup": 0.8212817340843224,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 105.73700070381165,
+      "tuning_ms": 133.73867900008918,
+      "ranking_ms": null,
+      "speedup": 1.0277575469743754,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 0,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 118.24599653482437,
+      "tuning_ms": 131.54388000111794,
+      "ranking_ms": null,
+      "speedup": 0.9190332328568308,
+      "source": "robust_results/gemm-0.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 9.91399958729744,
+      "tuning_ms": 62.429367997538066,
+      "ranking_ms": null,
+      "speedup": 0.943716042985508,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 8.309000171720982,
+      "tuning_ms": 42.10733199943206,
+      "ranking_ms": null,
+      "speedup": 1.1260079753670844,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 9.91399958729744,
+      "tuning_ms": 162.1101450000424,
+      "ranking_ms": null,
+      "speedup": 0.943716042985508,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 9.91399958729744,
+      "tuning_ms": 40.41526599758072,
+      "ranking_ms": null,
+      "speedup": 0.943716042985508,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 8.309000171720982,
+      "tuning_ms": 39.693286998954136,
+      "ranking_ms": null,
+      "speedup": 1.1260079753670844,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 9.3560004606843,
+      "tuning_ms": 13.42713600024581,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 16.170000657439232,
+      "tuning_ms": 36.33982199971797,
+      "ranking_ms": null,
+      "speedup": 1.1827457553981862,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 16.170000657439232,
+      "tuning_ms": 48.23391600075411,
+      "ranking_ms": null,
+      "speedup": 1.1827457553981862,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 21.023999899625778,
+      "tuning_ms": 46.54922500048997,
+      "ranking_ms": null,
+      "speedup": 0.9096746448668196,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C03",
+      "candidates": 12,
+      "latency_us": 15.65299928188324,
+      "tuning_ms": 248.0985129986948,
+      "ranking_ms": null,
+      "speedup": 1.221810548762203,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 19.12499964237213,
+      "tuning_ms": 15.499858996918192,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 16.170000657439232,
+      "tuning_ms": 44.14511900176876,
+      "ranking_ms": null,
+      "speedup": 1.1827457553981862,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 5.065999925136566,
+      "tuning_ms": 53.469571997993626,
+      "ranking_ms": null,
+      "speedup": 1.0116463121390344,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-47",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 5.065999925136566,
+      "tuning_ms": 42.83998100072495,
+      "ranking_ms": null,
+      "speedup": 1.0116463121390344,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 5.125000141561031,
+      "tuning_ms": 15.467999000975396,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 5.065999925136566,
+      "tuning_ms": 46.45731499840622,
+      "ranking_ms": null,
+      "speedup": 1.0116463121390344,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 5.065999925136566,
+      "tuning_ms": 38.76721299820929,
+      "ranking_ms": null,
+      "speedup": 1.0116463121390344,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 5.065999925136566,
+      "tuning_ms": 129.03499800086138,
+      "ranking_ms": null,
+      "speedup": 1.0116463121390344,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-11",
+      "selected": "C01",
+      "candidates": 3,
+      "latency_us": 3.9980001747608185,
+      "tuning_ms": 26.08076900287415,
+      "ranking_ms": null,
+      "speedup": 0.48849421825280354,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 1.5879999846220016,
+      "tuning_ms": 27.026490999560338,
+      "ranking_ms": null,
+      "speedup": 1.22984885948172,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "forest",
+      "selected": "C01",
+      "candidates": 3,
+      "latency_us": 3.9980001747608185,
+      "tuning_ms": 33.78059000169742,
+      "ranking_ms": null,
+      "speedup": 0.48849421825280354,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "exhaustive",
+      "selected": "C01",
+      "candidates": 12,
+      "latency_us": 3.9980001747608185,
+      "tuning_ms": 142.91248000154155,
+      "ranking_ms": null,
+      "speedup": 0.48849421825280354,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 1.9529999699443579,
+      "tuning_ms": 20.595432000845904,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.5689999563619494,
+      "tuning_ms": 33.402188000764,
+      "ranking_ms": null,
+      "speedup": 1.2447418892686217,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 3.140999935567379,
+      "tuning_ms": 135.4602680003154,
+      "ranking_ms": null,
+      "speedup": 1.3603948618034094,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 4.273000173270702,
+      "tuning_ms": 10.971134001010796,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "forest",
+      "selected": "C03",
+      "candidates": 3,
+      "latency_us": 3.570999950170517,
+      "tuning_ms": 36.99153900015517,
+      "ranking_ms": null,
+      "speedup": 1.196583655249467,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 4.7980002127587795,
+      "tuning_ms": 39.268669999728445,
+      "ranking_ms": null,
+      "speedup": 0.8905794047086526,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 3.140999935567379,
+      "tuning_ms": 36.34971900100936,
+      "ranking_ms": null,
+      "speedup": 1.3603948618034094,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 3.140999935567379,
+      "tuning_ms": 31.129193997912807,
+      "ranking_ms": null,
+      "speedup": 1.3603948618034094,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.841999987140298,
+      "tuning_ms": 6.1059770014253445,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 2.3769999388605356,
+      "tuning_ms": 27.018264998332597,
+      "ranking_ms": null,
+      "speedup": 1.19562476240646,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 2.3769999388605356,
+      "tuning_ms": 32.651866000378504,
+      "ranking_ms": null,
+      "speedup": 1.19562476240646,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "forest",
+      "selected": "C03",
+      "candidates": 3,
+      "latency_us": 3.0849999748170376,
+      "tuning_ms": 29.141120001440868,
+      "ranking_ms": null,
+      "speedup": 0.9212317699642278,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "exhaustive",
+      "selected": "C01",
+      "candidates": 12,
+      "latency_us": 1.686000032350421,
+      "tuning_ms": 117.81490499924985,
+      "ranking_ms": null,
+      "speedup": 1.6856464606221384,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 3.392999991774559,
+      "tuning_ms": 36.742397998750675,
+      "ranking_ms": null,
+      "speedup": 0.8376068358473279,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 52.87899821996689,
+      "tuning_ms": 100.48927800016827,
+      "ranking_ms": null,
+      "speedup": 1.1012689475249668,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 50.808001309633255,
+      "tuning_ms": 86.24661199792172,
+      "ranking_ms": null,
+      "speedup": 1.1461580305233596,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 58.23399871587753,
+      "tuning_ms": 25.827359000686556,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 50.808001309633255,
+      "tuning_ms": 82.45927200186998,
+      "ranking_ms": null,
+      "speedup": 1.1461580305233596,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-29",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 52.13100090622902,
+      "tuning_ms": 124.31987699892488,
+      "ranking_ms": null,
+      "speedup": 1.1170704130662352,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 52.87899821996689,
+      "tuning_ms": 373.3860709980945,
+      "ranking_ms": null,
+      "speedup": 1.1012689475249668,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "forest",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 129.87400591373444,
+      "tuning_ms": 191.9928550014447,
+      "ranking_ms": null,
+      "speedup": 1.1084126719871055,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 143.95399391651154,
+      "tuning_ms": 56.03937400155701,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 132.40300118923187,
+      "tuning_ms": 193.50580399986939,
+      "ranking_ms": null,
+      "speedup": 1.087241169939727,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "exhaustive",
+      "selected": "C06",
+      "candidates": 12,
+      "latency_us": 138.5589987039566,
+      "tuning_ms": 744.7283749970666,
+      "ranking_ms": null,
+      "speedup": 1.038936447744414,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-29",
+      "selected": "C12",
+      "candidates": 3,
+      "latency_us": 131.75000250339508,
+      "tuning_ms": 178.28880399974878,
+      "ranking_ms": null,
+      "speedup": 1.0926299140890108,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 135.90699434280396,
+      "tuning_ms": 237.8511269998853,
+      "ranking_ms": null,
+      "speedup": 1.0592096058971792,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C09",
+      "candidates": 12,
+      "latency_us": 102.2540032863617,
+      "tuning_ms": 663.9680520020192,
+      "ranking_ms": null,
+      "speedup": 1.2769378401812843,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 124.58900362253189,
+      "tuning_ms": 147.24272300009034,
+      "ranking_ms": null,
+      "speedup": 1.0480219145340588,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 96.72199934720993,
+      "tuning_ms": 158.9453919987136,
+      "ranking_ms": null,
+      "speedup": 1.349972157188903,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 104.73699867725372,
+      "tuning_ms": 131.2826009998389,
+      "ranking_ms": null,
+      "speedup": 1.2466655313346653,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 104.73699867725372,
+      "tuning_ms": 179.49573199803126,
+      "ranking_ms": null,
+      "speedup": 1.2466655313346653,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 130.57200610637665,
+      "tuning_ms": 46.33067000031588,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-47",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 19.240999594330788,
+      "tuning_ms": 58.28061799911666,
+      "ranking_ms": null,
+      "speedup": 1.062938549553032,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 20.452000200748444,
+      "tuning_ms": 19.053716001508292,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 19.240999594330788,
+      "tuning_ms": 64.36545599717647,
+      "ranking_ms": null,
+      "speedup": 1.062938549553032,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "exhaustive",
+      "selected": "C09",
+      "candidates": 12,
+      "latency_us": 18.025999888777733,
+      "tuning_ms": 226.11457700259052,
+      "ranking_ms": null,
+      "speedup": 1.1345833976999546,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 19.240999594330788,
+      "tuning_ms": 52.655112001957605,
+      "ranking_ms": null,
+      "speedup": 1.062938549553032,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "forest",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 18.96899938583374,
+      "tuning_ms": 51.62224900050205,
+      "ranking_ms": null,
+      "speedup": 1.0781802342205897,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 16.137000173330307,
+      "tuning_ms": 50.737819001369644,
+      "ranking_ms": null,
+      "speedup": 1.0428828533918102,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 15.158000402152538,
+      "tuning_ms": 51.61162800141028,
+      "ranking_ms": null,
+      "speedup": 1.11023884018086,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 16.137000173330307,
+      "tuning_ms": 44.74102400126867,
+      "ranking_ms": null,
+      "speedup": 1.0428828533918102,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 16.829000785946846,
+      "tuning_ms": 15.019267000752734,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 15.158000402152538,
+      "tuning_ms": 41.5788540012727,
+      "ranking_ms": null,
+      "speedup": 1.11023884018086,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 16.137000173330307,
+      "tuning_ms": 253.9631939980609,
+      "ranking_ms": null,
+      "speedup": 1.0428828533918102,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 99.90499913692474,
+      "tuning_ms": 131.38458400135278,
+      "ranking_ms": null,
+      "speedup": 1.1197537747346524,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C10",
+      "candidates": 3,
+      "latency_us": 99.90499913692474,
+      "tuning_ms": 129.3332109999028,
+      "ranking_ms": null,
+      "speedup": 1.1197537747346524,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 99.56999868154526,
+      "tuning_ms": 525.668605001556,
+      "ranking_ms": null,
+      "speedup": 1.1235211547629353,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 109.98799651861191,
+      "tuning_ms": 131.27956800235552,
+      "ranking_ms": null,
+      "speedup": 1.0171018969283934,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 111.86899989843369,
+      "tuning_ms": 42.54692799804616,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 99.56999868154526,
+      "tuning_ms": 154.95629200086114,
+      "ranking_ms": null,
+      "speedup": 1.1235211547629353,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 2.9750000685453415,
+      "tuning_ms": 50.207856998895295,
+      "ranking_ms": null,
+      "speedup": 1.2147899030234957,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "forest",
+      "selected": "C01",
+      "candidates": 3,
+      "latency_us": 2.5160000659525394,
+      "tuning_ms": 48.84480100008659,
+      "ranking_ms": null,
+      "speedup": 1.4364069753689985,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-47",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 2.9750000685453415,
+      "tuning_ms": 32.8920729989477,
+      "ranking_ms": null,
+      "speedup": 1.2147899030234957,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 3.6140000447630882,
+      "tuning_ms": 13.138852002157364,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 2.9750000685453415,
+      "tuning_ms": 41.19162500137463,
+      "ranking_ms": null,
+      "speedup": 1.2147899030234957,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "exhaustive",
+      "selected": "C01",
+      "candidates": 12,
+      "latency_us": 2.5160000659525394,
+      "tuning_ms": 140.44072899923776,
+      "ranking_ms": null,
+      "speedup": 1.4364069753689985,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 8.36899969726801,
+      "tuning_ms": 61.67931899835821,
+      "ranking_ms": null,
+      "speedup": 1.1249850742448513,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 8.426999673247337,
+      "tuning_ms": 179.34015600258135,
+      "ranking_ms": null,
+      "speedup": 1.1172422108517928,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 8.36899969726801,
+      "tuning_ms": 44.60782800015295,
+      "ranking_ms": null,
+      "speedup": 1.1249850742448513,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-47",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 8.36899969726801,
+      "tuning_ms": 40.77912199863931,
+      "ranking_ms": null,
+      "speedup": 1.1249850742448513,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 8.36899969726801,
+      "tuning_ms": 40.12238500217791,
+      "ranking_ms": null,
+      "speedup": 1.1249850742448513,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 9.41499974578619,
+      "tuning_ms": 13.070064997009467,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 3.102000104263425,
+      "tuning_ms": 139.63557699753437,
+      "ranking_ms": null,
+      "speedup": 1.39716305402639,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-29",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 4.43900004029274,
+      "tuning_ms": 40.03664600168122,
+      "ranking_ms": null,
+      "speedup": 0.9763460013343572,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 4.333999939262867,
+      "tuning_ms": 13.218379997852026,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 4.43900004029274,
+      "tuning_ms": 50.51310300041223,
+      "ranking_ms": null,
+      "speedup": 0.9763460013343572,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 3.102000104263425,
+      "tuning_ms": 46.01113899843767,
+      "ranking_ms": null,
+      "speedup": 1.39716305402639,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 4.43900004029274,
+      "tuning_ms": 44.793661996664014,
+      "ranking_ms": null,
+      "speedup": 0.9763460013343572,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-47",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.554999966174364,
+      "tuning_ms": 33.311811999737984,
+      "ranking_ms": null,
+      "speedup": 1.9864952234530386,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 1.554999966174364,
+      "tuning_ms": 122.66231700050412,
+      "ranking_ms": null,
+      "speedup": 1.9864952234530386,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 3.089000005275011,
+      "tuning_ms": 12.788321997504681,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "forest",
+      "selected": "C03",
+      "candidates": 3,
+      "latency_us": 5.117000080645084,
+      "tuning_ms": 30.094468002062058,
+      "ranking_ms": null,
+      "speedup": 0.6036740192674749,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-11",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 1.8269999418407679,
+      "tuning_ms": 28.909963002661243,
+      "ranking_ms": null,
+      "speedup": 1.690749919872867,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 1,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-29",
+      "selected": "C12",
+      "candidates": 3,
+      "latency_us": 4.6339998953044415,
+      "tuning_ms": 34.23707699766965,
+      "ranking_ms": null,
+      "speedup": 0.6665947507692104,
+      "source": "robust_results/gemm-1.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "forest",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 3.1969998963177204,
+      "tuning_ms": 61.05883599957451,
+      "ranking_ms": null,
+      "speedup": 1.310916531267547,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 4.191000014543533,
+      "tuning_ms": 9.19038299980457,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 4.191000014543533,
+      "tuning_ms": 29.325763000088045,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 3.1969998963177204,
+      "tuning_ms": 122.55536600059713,
+      "ranking_ms": null,
+      "speedup": 1.310916531267547,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 4.191000014543533,
+      "tuning_ms": 36.862491000647424,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        64,
+        1024,
+        256
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 5.619999952614307,
+      "tuning_ms": 38.549187000171514,
+      "ranking_ms": null,
+      "speedup": 0.745729546242072,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 18.123000860214233,
+      "tuning_ms": 10.910151999269146,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C03",
+      "candidates": 12,
+      "latency_us": 15.537000261247158,
+      "tuning_ms": 226.49387500132434,
+      "ranking_ms": null,
+      "speedup": 1.1664414337056526,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 18.123000860214233,
+      "tuning_ms": 69.2951129967696,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 22.321000695228577,
+      "tuning_ms": 66.81169000148657,
+      "ranking_ms": null,
+      "speedup": 0.8119260022283982,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 20.973000675439835,
+      "tuning_ms": 58.860392000497086,
+      "ranking_ms": null,
+      "speedup": 0.8641110130434002,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        256,
+        1024,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 18.123000860214233,
+      "tuning_ms": 45.76728599931812,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 118.48100274801254,
+      "tuning_ms": 52.87046100056614,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 104.03300076723099,
+      "tuning_ms": 191.97379799879855,
+      "ranking_ms": null,
+      "speedup": 1.138879027560767,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C10",
+      "candidates": 12,
+      "latency_us": 108.70300233364105,
+      "tuning_ms": 549.1107919988281,
+      "ranking_ms": null,
+      "speedup": 1.0899515211581734,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 118.48100274801254,
+      "tuning_ms": 198.83494500027155,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 112.10799962282181,
+      "tuning_ms": 124.72730300214607,
+      "ranking_ms": null,
+      "speedup": 1.0568469970620489,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        2048,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 118.48100274801254,
+      "tuning_ms": 142.7695019992825,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 54.058998823165894,
+      "tuning_ms": 95.96376099943882,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 45.89900001883507,
+      "tuning_ms": 370.927173000382,
+      "ranking_ms": null,
+      "speedup": 1.1777816248934028,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 54.058998823165894,
+      "tuning_ms": 27.068228999269195,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 50.84099993109703,
+      "tuning_ms": 88.59478299928014,
+      "ranking_ms": null,
+      "speedup": 1.0632953501392597,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 49.024999141693115,
+      "tuning_ms": 99.48974600047222,
+      "ranking_ms": null,
+      "speedup": 1.1026823002469293,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        896,
+        896,
+        896
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 45.89900001883507,
+      "tuning_ms": 88.07525000156602,
+      "ranking_ms": null,
+      "speedup": 1.1777816248934028,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 145.09400725364685,
+      "tuning_ms": 52.492211001663236,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 146.81799709796906,
+      "tuning_ms": 180.41529699985404,
+      "ranking_ms": null,
+      "speedup": 0.988257639537394,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 143.7940001487732,
+      "tuning_ms": 167.15813599876128,
+      "ranking_ms": null,
+      "speedup": 1.00904076041788,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-47",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 146.81799709796906,
+      "tuning_ms": 158.34148599969922,
+      "ranking_ms": null,
+      "speedup": 0.988257639537394,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "exhaustive",
+      "selected": "C10",
+      "candidates": 12,
+      "latency_us": 142.93000102043152,
+      "tuning_ms": 703.8704080005118,
+      "ranking_ms": null,
+      "speedup": 1.01514032196016,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1280,
+        1280,
+        1280
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 141.00399613380432,
+      "tuning_ms": 143.56425699952524,
+      "ranking_ms": null,
+      "speedup": 1.0290063489829135,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "exhaustive",
+      "selected": "C01",
+      "candidates": 12,
+      "latency_us": 1.7729999963194132,
+      "tuning_ms": 169.8775270015176,
+      "ranking_ms": null,
+      "speedup": 1.2256063281609386,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-29",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 3.3050000201910734,
+      "tuning_ms": 37.097276999702444,
+      "ranking_ms": null,
+      "speedup": 0.6574886541733712,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "forest",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 3.4809999633580446,
+      "tuning_ms": 27.650497999275103,
+      "ranking_ms": null,
+      "speedup": 0.6242459173203059,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.1730000153183937,
+      "tuning_ms": 8.286267999210395,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-47",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 3.3050000201910734,
+      "tuning_ms": 30.19721800228581,
+      "ranking_ms": null,
+      "speedup": 0.6574886541733712,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        48,
+        48,
+        48
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 2.1730000153183937,
+      "tuning_ms": 32.23310099929222,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 4.401999991387129,
+      "tuning_ms": 46.773431000474375,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 6.0339998453855515,
+      "tuning_ms": 49.83915500270086,
+      "ranking_ms": null,
+      "speedup": 0.7295326655922141,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 3.289999905973673,
+      "tuning_ms": 37.104710998391965,
+      "ranking_ms": null,
+      "speedup": 1.3379939565938561,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 4.401999991387129,
+      "tuning_ms": 32.31366200270713,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 4.401999991387129,
+      "tuning_ms": 16.63885800007847,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1024,
+        64,
+        256
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 3.289999905973673,
+      "tuning_ms": 130.64128699988942,
+      "ranking_ms": null,
+      "speedup": 1.3379939565938561,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 2.4560000747442245,
+      "tuning_ms": 45.009682999079814,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 2.4560000747442245,
+      "tuning_ms": 39.348268997855484,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "forest",
+      "selected": "C02",
+      "candidates": 3,
+      "latency_us": 1.744000008329749,
+      "tuning_ms": 36.09625300305197,
+      "ranking_ms": null,
+      "speedup": 1.4082569168657098,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.4560000747442245,
+      "tuning_ms": 14.663777001260314,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 3.0060000717639923,
+      "tuning_ms": 44.55661400061217,
+      "ranking_ms": null,
+      "speedup": 0.8170326068232544,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        80,
+        160,
+        96
+      ],
+      "policy": "exhaustive",
+      "selected": "C01",
+      "candidates": 12,
+      "latency_us": 2.6050000451505184,
+      "tuning_ms": 126.68530299924896,
+      "ranking_ms": null,
+      "speedup": 0.9428023156146684,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 4.69100009649992,
+      "tuning_ms": 41.57309500078554,
+      "ranking_ms": null,
+      "speedup": 0.7375825975501313,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 3.4600000362843275,
+      "tuning_ms": 44.25761899983627,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 3.4600000362843275,
+      "tuning_ms": 9.786209000594681,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 3.4600000362843275,
+      "tuning_ms": 32.328467998013366,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "exhaustive",
+      "selected": "C02",
+      "candidates": 12,
+      "latency_us": 3.1419999431818724,
+      "tuning_ms": 153.61541799939005,
+      "ranking_ms": null,
+      "speedup": 1.1012094522129174,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        192,
+        192,
+        192
+      ],
+      "policy": "forest",
+      "selected": "C01",
+      "candidates": 3,
+      "latency_us": 2.7179999742656946,
+      "tuning_ms": 35.45800999927451,
+      "ranking_ms": null,
+      "speedup": 1.272994874556279,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "forest",
+      "selected": "C05",
+      "candidates": 3,
+      "latency_us": 3.792000003159046,
+      "tuning_ms": 33.176952001667814,
+      "ranking_ms": null,
+      "speedup": 2.281645503556439,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 8.65199975669384,
+      "tuning_ms": 33.955475002585445,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 8.65199975669384,
+      "tuning_ms": 10.84725400141906,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 3.792000003159046,
+      "tuning_ms": 227.21247600202332,
+      "ranking_ms": null,
+      "speedup": 2.281645503556439,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 7.141000125557184,
+      "tuning_ms": 52.29357400094159,
+      "ranking_ms": null,
+      "speedup": 1.21159495932914,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        320,
+        320,
+        320
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 8.65199975669384,
+      "tuning_ms": 37.642909002897795,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 9.251000359654427,
+      "tuning_ms": 9.796335998544237,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 8.456000126898289,
+      "tuning_ms": 47.259061997465324,
+      "ranking_ms": null,
+      "speedup": 1.0940161093691645,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "exhaustive",
+      "selected": "C05",
+      "candidates": 12,
+      "latency_us": 9.517000056803226,
+      "tuning_ms": 231.94221300218487,
+      "ranking_ms": null,
+      "speedup": 0.9720500477502204,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 8.440000005066395,
+      "tuning_ms": 58.425678998901276,
+      "ranking_ms": null,
+      "speedup": 1.0960900893484835,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 10.102000087499619,
+      "tuning_ms": 64.31136900209822,
+      "ranking_ms": null,
+      "speedup": 0.9157592832632983,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        1536,
+        128,
+        512
+      ],
+      "policy": "random-47",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 10.102000087499619,
+      "tuning_ms": 43.94207400036976,
+      "ranking_ms": null,
+      "speedup": 0.9157592832632983,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 9.38900001347065,
+      "tuning_ms": 45.541559000412235,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 9.23100020736456,
+      "tuning_ms": 53.95263800164685,
+      "ranking_ms": null,
+      "speedup": 1.0171162173715518,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 8.60700011253357,
+      "tuning_ms": 52.30363300142926,
+      "ranking_ms": null,
+      "speedup": 1.090856267074788,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 9.23100020736456,
+      "tuning_ms": 169.71059000206878,
+      "ranking_ms": null,
+      "speedup": 1.0171162173715518,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 9.38900001347065,
+      "tuning_ms": 15.053893002914265,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        128,
+        1536,
+        512
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 10.104999877512455,
+      "tuning_ms": 48.88136799854692,
+      "ranking_ms": null,
+      "speedup": 0.929144000720358,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 124.59900230169296,
+      "tuning_ms": 142.57458400243195,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 103.89299690723419,
+      "tuning_ms": 141.6770309988351,
+      "ranking_ms": null,
+      "speedup": 1.1993012619796415,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "forest",
+      "selected": "C06",
+      "candidates": 3,
+      "latency_us": 99.542997777462,
+      "tuning_ms": 125.23295299979509,
+      "ranking_ms": null,
+      "speedup": 1.25171036721484,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 117.34399944543839,
+      "tuning_ms": 132.68632600011188,
+      "ranking_ms": null,
+      "speedup": 1.0618267903816245,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 124.59900230169296,
+      "tuning_ms": 46.50394200143637,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        2048,
+        1024,
+        768
+      ],
+      "policy": "exhaustive",
+      "selected": "C10",
+      "candidates": 12,
+      "latency_us": 106.7579984664917,
+      "tuning_ms": 573.9633899975161,
+      "ranking_ms": null,
+      "speedup": 1.1671163200085757,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "forest",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 19.189000129699707,
+      "tuning_ms": 56.037202000879915,
+      "ranking_ms": null,
+      "speedup": 1.078743034373078,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-47",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 19.189000129699707,
+      "tuning_ms": 51.68348300139769,
+      "ranking_ms": null,
+      "speedup": 1.078743034373078,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-29",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 19.189000129699707,
+      "tuning_ms": 56.99882399858325,
+      "ranking_ms": null,
+      "speedup": 1.078743034373078,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 20.70000022649765,
+      "tuning_ms": 16.79731300100684,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "exhaustive",
+      "selected": "C09",
+      "candidates": 12,
+      "latency_us": 18.748000264167786,
+      "tuning_ms": 224.9488699999347,
+      "ranking_ms": null,
+      "speedup": 1.104117769086052,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        640,
+        640,
+        640
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 18.748000264167786,
+      "tuning_ms": 55.39198499900522,
+      "ranking_ms": null,
+      "speedup": 1.104117769086052,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "exhaustive",
+      "selected": "C07",
+      "candidates": 12,
+      "latency_us": 14.662000350654125,
+      "tuning_ms": 190.20920199909597,
+      "ranking_ms": null,
+      "speedup": 1.1478651453582858,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-29",
+      "selected": "C08",
+      "candidates": 3,
+      "latency_us": 18.49599927663803,
+      "tuning_ms": 53.53747399931308,
+      "ranking_ms": null,
+      "speedup": 0.9099264609619934,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 16.829999163746834,
+      "tuning_ms": 47.798023999348516,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 16.829999163746834,
+      "tuning_ms": 15.380925000499701,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "random-11",
+      "selected": "C09",
+      "candidates": 3,
+      "latency_us": 18.93400028347969,
+      "tuning_ms": 48.721975999796996,
+      "ranking_ms": null,
+      "speedup": 0.888877094737944,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        768,
+        256,
+        1024
+      ],
+      "policy": "forest",
+      "selected": "C07",
+      "candidates": 3,
+      "latency_us": 14.662000350654125,
+      "tuning_ms": 44.38371699870913,
+      "ranking_ms": null,
+      "speedup": 1.1478651453582858,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "forest",
+      "selected": "C03",
+      "candidates": 3,
+      "latency_us": 4.18699998408556,
+      "tuning_ms": 26.251002000208246,
+      "ranking_ms": null,
+      "speedup": 0.6981131876122308,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "fixed",
+      "selected": "C04",
+      "candidates": 1,
+      "latency_us": 2.92299990542233,
+      "tuning_ms": 8.72562999938964,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-47",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 2.92299990542233,
+      "tuning_ms": 25.522832002025098,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-11",
+      "selected": "C04",
+      "candidates": 3,
+      "latency_us": 2.92299990542233,
+      "tuning_ms": 28.226782000274397,
+      "ranking_ms": null,
+      "speedup": 1.0,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "exhaustive",
+      "selected": "C03",
+      "candidates": 12,
+      "latency_us": 4.18699998408556,
+      "tuning_ms": 136.38557300146203,
+      "ranking_ms": null,
+      "speedup": 0.6981131876122308,
+      "source": "robust_results/gemm-2.json"
+    },
+    {
+      "architecture": "NVIDIA",
+      "precision": "fp16",
+      "trial": 2,
+      "shape": [
+        24,
+        96,
+        48
+      ],
+      "policy": "random-29",
+      "selected": "C11",
+      "candidates": 3,
+      "latency_us": 3.131000092253089,
+      "tuning_ms": 34.129913001379464,
+      "ranking_ms": null,
+      "speedup": 0.9335674925895385,
+      "source": "robust_results/gemm-2.json"
+    }
+  ],
+  "paired": {
+    "CPU": {
+      "random_over_predictive": 0.9823574198138941,
+      "ci95": [
+        0.8824445557050035,
+        1.089599146943264
+      ],
+      "shapes": 6,
+      "per_shape_log_ratios": {
+        "96x640x320": 0.0410719823950728,
+        "192x192x192": 0.16763803155652846,
+        "384x384x384": -0.22323432919127995,
+        "384x768x512": 0.07916459836897842,
+        "640x96x320": -0.1463840503797031,
+        "640x640x640": -0.025056626061063975
+      }
+    },
+    "NVIDIA": {
+      "random_over_predictive": 1.0455071079649894,
+      "ci95": [
+        0.9786058555759074,
+        1.1184007484215102
+      ],
+      "shapes": 16,
+      "per_shape_log_ratios": {
+        "24x96x48": -0.23579062699899847,
+        "48x48x48": -0.03136655588295844,
+        "64x1024x256": 0.10725823472225586,
+        "80x160x96": 0.13539855434860873,
+        "128x1536x512": -0.0016212071478934151,
+        "192x192x192": 0.21394852277070076,
+        "256x1024x768": -0.1539079681865997,
+        "320x320x320": 0.3445584640536703,
+        "640x640x640": -0.035170588477831964,
+        "768x256x1024": 0.06419387516157006,
+        "896x896x896": 0.02261885083690082,
+        "1024x64x256": 0.22837556904095768,
+        "1024x2048x768": -0.022791495351291702,
+        "1280x1280x1280": 0.028734039931096928,
+        "1536x128x512": 0.026591087080710746,
+        "2048x1024x768": 0.021003859953205913
+      }
+    }
+  },
+  "inference": [
+    {
+      "batch": 32,
+      "backend": "eager",
+      "warm_us": [
+        158.5989994055126,
+        164.98600234626792,
+        182.1375008148607
+      ],
+      "trial_medians_us": [
+        164.98600234626792,
+        199.28899928345345,
+        152.21199646475725
+      ],
+      "device_us": [
+        8.029500022530556,
+        10.621000081300735,
+        11.605000123381615
+      ],
+      "cold_ms": [
+        316.8274819981889,
+        333.6652369980584,
+        361.0255679996044
+      ],
+      "enqueue_us": [
+        127.53600276482757,
+        133.52700261748396,
+        135.42100168706384
+      ],
+      "break_even_calls": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 32,
+      "backend": "compiled",
+      "warm_us": [
+        265.0559999892721,
+        273.71699979994446,
+        324.51650076836813
+      ],
+      "trial_medians_us": [
+        273.71699979994446,
+        375.3160017367918,
+        256.39500017859973
+      ],
+      "device_us": [
+        4.9940000753849745,
+        5.028000101447105,
+        6.0495000798255205
+      ],
+      "cold_ms": [
+        3330.4172344996914,
+        3460.2172960003372,
+        3523.7619244999223
+      ],
+      "enqueue_us": [
+        240.09500157262664,
+        243.85200231336057,
+        291.45050211809576
+      ],
+      "break_even_calls": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 32,
+      "backend": "kernellab",
+      "warm_us": [
+        164.19400162703823,
+        183.87000091024674,
+        197.98150060523767
+      ],
+      "trial_medians_us": [
+        144.51800234382972,
+        212.0930003002286,
+        183.87000091024674
+      ],
+      "device_us": [
+        4.445499973371625,
+        4.5369998551905155,
+        5.263499915599823
+      ],
+      "cold_ms": [
+        1993.9699530004873,
+        2013.2053500019538,
+        2247.025164000661
+      ],
+      "enqueue_us": [
+        126.76000005740207,
+        133.8680012850091,
+        134.845000502537
+      ],
+      "break_even_calls": [
+        79383.40095794658,
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 32,
+      "backend": "preallocated",
+      "warm_us": [
+        145.54449990100693,
+        146.24100003857166,
+        171.547999343602
+      ],
+      "trial_medians_us": [
+        144.8479997634422,
+        196.85499864863232,
+        146.24100003857166
+      ],
+      "device_us": [
+        4.462000215426087,
+        4.521000199019909,
+        4.792500054463744
+      ],
+      "cold_ms": [
+        1993.9699530004873,
+        2013.2053500019538,
+        2247.025164000661
+      ],
+      "enqueue_us": [
+        110.80550029873848,
+        112.6690003729891,
+        126.87050002568867
+      ],
+      "break_even_calls": [
+        80684.2408683817,
+        688062.6097797932,
+        359601.57865526923
+      ]
+    },
+    {
+      "batch": 32,
+      "backend": "graph",
+      "warm_us": [
+        51.11949940328486,
+        52.90799890644848,
+        58.362998970551416
+      ],
+      "trial_medians_us": [
+        49.33099990012124,
+        63.81799903465435,
+        52.90799890644848
+      ],
+      "device_us": [
+        18.19199975579977,
+        23.391999304294586,
+        28.384000062942505
+      ],
+      "cold_ms": [
+        1995.6138130000909,
+        2015.0839720008662,
+        2248.747366000316
+      ],
+      "enqueue_us": [
+        20.062001567566767,
+        20.84900188492611,
+        21.45500184269622
+      ],
+      "break_even_calls": [
+        14065.090472477985,
+        12372.78771045211,
+        21638.056632513904
+      ]
+    },
+    {
+      "batch": 128,
+      "backend": "eager",
+      "warm_us": [
+        157.98799904587213,
+        178.1999999366235,
+        230.7524991920218
+      ],
+      "trial_medians_us": [
+        137.77599815512076,
+        178.1999999366235,
+        283.3049984474201
+      ],
+      "device_us": [
+        6.161500001326203,
+        6.618000101298094,
+        7.975000189617276
+      ],
+      "cold_ms": [
+        0.7643760018254397,
+        0.8543630028725602,
+        0.9088895021704957
+      ],
+      "enqueue_us": [
+        130.4319976043189,
+        150.25899847387336,
+        189.02549891208764
+      ],
+      "break_even_calls": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 128,
+      "backend": "compiled",
+      "warm_us": [
+        288.4345012716949,
+        330.82300069509074,
+        464.3555002985522
+      ],
+      "trial_medians_us": [
+        246.04600184829906,
+        330.82300069509074,
+        597.8879999020137
+      ],
+      "device_us": [
+        5.511000053957105,
+        5.518999882042408,
+        7.707499898970127
+      ],
+      "cold_ms": [
+        682.7973555009521,
+        775.6161450015497,
+        794.2222215006041
+      ],
+      "enqueue_us": [
+        259.9064991954947,
+        292.1409977716394,
+        409.708998631686
+      ],
+      "break_even_calls": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 128,
+      "backend": "kernellab",
+      "warm_us": [
+        156.25950072717387,
+        169.23300063353963,
+        200.69150014023762
+      ],
+      "trial_medians_us": [
+        143.2860008208081,
+        169.23300063353963,
+        232.1499996469356
+      ],
+      "device_us": [
+        4.781000083312392,
+        4.980999976396561,
+        6.073500029742718
+      ],
+      "cold_ms": [
+        1086.1349994975171,
+        1138.7848459962697,
+        1192.469212497599
+      ],
+      "enqueue_us": [
+        125.44199853437021,
+        140.41000031284057,
+        173.02050036960281
+      ],
+      "break_even_calls": [
+        null,
+        138875.8015814478,
+        22242.624507382952
+      ]
+    },
+    {
+      "batch": 128,
+      "backend": "preallocated",
+      "warm_us": [
+        168.60250070749316,
+        197.65600154642016,
+        207.04350208688993
+      ],
+      "trial_medians_us": [
+        139.54899986856617,
+        197.65600154642016,
+        216.4310026273597
+      ],
+      "device_us": [
+        5.171000026166439,
+        5.669999867677689,
+        6.364499917253852
+      ],
+      "cold_ms": [
+        1086.1349994975171,
+        1138.7848459962697,
+        1192.469212497599
+      ],
+      "enqueue_us": [
+        129.37500105181243,
+        159.23500177450478,
+        174.16750051779673
+      ],
+      "break_even_calls": [
+        null,
+        null,
+        17014.407708735805
+      ]
+    },
+    {
+      "batch": 128,
+      "backend": "graph",
+      "warm_us": [
+        55.34799856832251,
+        62.11599975358695,
+        68.99349864397664
+      ],
+      "trial_medians_us": [
+        48.57999738305807,
+        62.11599975358695,
+        75.87099753436632
+      ],
+      "device_us": [
+        18.52799952030182,
+        19.807999953627586,
+        34.896000288426876
+      ],
+      "cold_ms": [
+        1087.3048079974978,
+        1139.9342059958144,
+        1194.259530499039
+      ],
+      "enqueue_us": [
+        20.48299938905984,
+        22.902000637259334,
+        28.918499083374627
+      ],
+      "break_even_calls": [
+        11592.45943818442,
+        10748.513921229629,
+        5490.762290564637
+      ]
+    }
+  ],
+  "notes": "Derived from historical measurements; no new benchmark. Wall reduction is a ratio of pooled medians, not a paired causal estimate.",
+  "matchedGraphs": [
+    {
+      "batch": 32,
+      "trial_us": {
+        "pytorch": [
+          42.89899516152218,
+          36.086996260564774,
+          35.54599970811978
+        ],
+        "kernellab": [
+          45.71500176098198,
+          35.857003240380436,
+          35.50600376911461
+        ]
+      },
+      "median_us": {
+        "pytorch": 36.086996260564774,
+        "kernellab": 35.857003240380436
+      },
+      "speedup_by_trial": [
+        0.9384008204968883,
+        1.0064141729480989,
+        1.0011264556626887
+      ]
+    },
+    {
+      "batch": 128,
+      "trial_us": {
+        "pytorch": [
+          36.60799848148599,
+          39.794002077542245,
+          38.48099731840193
+        ],
+        "kernellab": [
+          39.55300053348765,
+          36.42799856606871,
+          39.45299977203831
+        ]
+      },
+      "median_us": {
+        "pytorch": 38.48099731840193,
+        "kernellab": 39.45299977203831
+      },
+      "speedup_by_trial": [
+        0.9255428915055822,
+        1.0924015494666468,
+        0.9753630279255655
+      ]
+    }
+  ]
+}

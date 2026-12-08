@@ -1,0 +1,5 @@
+device,precision,M,N,K,training_shapes,fixed_candidates,total_candidates,shortlisted,predicted_top_config,shortlist_configs,selected_config,oracle_config,fixed_config,torch_us,fixed_us,selected_us,oracle_us,slowdown_vs_oracle_pct,speedup_vs_fixed,speedup_vs_torch,candidate_reduction_pct
+NVIDIA GeForce RTX 5060 Laptop GPU,fp16,256,256,256,3,1,12,3,C05,C05;C09;C11,C09,C09,C04,11.414857,14.020315,11.049634,11.049634,0.0,1.2688,1.0331,75.0
+NVIDIA GeForce RTX 5060 Laptop GPU,fp16,512,512,512,3,1,12,3,C09,C09;C07;C04,C09,C05,C04,20.410545,23.763404,20.561091,17.875126,15.026,1.1557,0.9927,75.0
+NVIDIA GeForce RTX 5060 Laptop GPU,fp16,512,2048,512,3,1,12,3,C09,C09;C07;C05,C07,C07,C04,42.881352,53.010479,43.331556,43.331556,0.0,1.2234,0.9896,75.0
+NVIDIA GeForce RTX 5060 Laptop GPU,fp16,1024,1024,1024,3,1,12,3,C09,C09;C05;C07,C09,C09,C04,76.958627,84.410972,73.805257,73.805257,0.0,1.1437,1.0427,75.0

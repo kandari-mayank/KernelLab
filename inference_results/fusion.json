@@ -1,0 +1,230 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cases": [
+    {
+      "shape": [
+        65,
+        97,
+        71
+      ],
+      "dtype": "fp16",
+      "layout": "transposed",
+      "config_id": "C04",
+      "checks": [
+        {
+          "config_id": "C01",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C02",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C03",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C04",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C05",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C06",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C07",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C08",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C09",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C10",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C11",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        },
+        {
+          "config_id": "C12",
+          "max_abs_error": 0.001953125,
+          "max_abs_error_fp64": 3.0517578125e-05
+        }
+      ],
+      "torch_us": 8.364999666810036,
+      "unfused_us": 5.489000119268894,
+      "fused_us": 4.5449999161064625
+    },
+    {
+      "shape": [
+        32,
+        256,
+        128
+      ],
+      "dtype": "fp16",
+      "layout": "transposed",
+      "config_id": "C04",
+      "checks": [
+        {
+          "config_id": "C01",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C02",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C03",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C04",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C05",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C06",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C07",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C08",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C09",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C10",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C11",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C12",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        }
+      ],
+      "torch_us": 3.636999987065792,
+      "unfused_us": 6.779000163078308,
+      "fused_us": 2.693000016734004
+    },
+    {
+      "shape": [
+        128,
+        256,
+        128
+      ],
+      "dtype": "fp16",
+      "layout": "transposed",
+      "config_id": "C04",
+      "checks": [
+        {
+          "config_id": "C01",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C02",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C03",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C04",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C05",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C06",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C07",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C08",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C09",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C10",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C11",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        },
+        {
+          "config_id": "C12",
+          "max_abs_error": 0.0,
+          "max_abs_error_fp64": 0.0009765625
+        }
+      ],
+      "torch_us": 3.8399999029934406,
+      "unfused_us": 5.756999831646681,
+      "fused_us": 2.66100000590086
+    }
+  ]
+}

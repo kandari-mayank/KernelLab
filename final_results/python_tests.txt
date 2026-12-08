@@ -1,0 +1,22 @@
+test_missing_shortlisted_or_fixed_measurement_is_reported (test_analyze_results.HeldOutSelectionTests.test_missing_shortlisted_or_fixed_measurement_is_reported) ... ok
+test_only_replay_changes_when_held_out_measurements_change (test_analyze_results.HeldOutSelectionTests.test_only_replay_changes_when_held_out_measurements_change) ... ok
+test_other_devices_and_precisions_do_not_train_the_fold (test_analyze_results.HeldOutSelectionTests.test_other_devices_and_precisions_do_not_train_the_fold) ... ok
+test_disjoint_and_reject_test_training (test_cpu_native.CpuSelectorTests.test_disjoint_and_reject_test_training) ... ok
+test_saved_results_and_preservation (test_cpu_native.CpuSelectorTests.test_saved_results_and_preservation) ... ok
+test_reject_invalid_and_alias (test_cpu_native.NativeTests.test_reject_invalid_and_alias) ... ok
+test_shapes_tiles_threads_and_overwrite (test_cpu_native.NativeTests.test_shapes_tiles_threads_and_overwrite) ... ok
+test_matched_graph_evidence (test_final_evaluation.FinalAuditTests.test_matched_graph_evidence) ... ok
+test_pairing_counts_shapes_not_inner_samples (test_final_evaluation.FinalAuditTests.test_pairing_counts_shapes_not_inner_samples) ... ok
+test_phase5_historical_preservation (test_final_evaluation.FinalAuditTests.test_phase5_historical_preservation) ... ok
+test_saved_cpu_scores_and_gpu_model_hash (test_final_evaluation.FinalAuditTests.test_saved_cpu_scores_and_gpu_model_hash) ... ok
+test_entire_shape_excluded_across_layouts (test_inference.ForestTests.test_entire_shape_excluded_across_layouts) ... ok
+test_random_forest_is_seeded_and_uses_configuration (test_inference.ForestTests.test_random_forest_is_seeded_and_uses_configuration) ... ok
+test_fused_and_plain_partial_tiles (test_inference.InferenceGpuTests.test_fused_and_plain_partial_tiles) ... ok
+test_hardware_results (test_inference.SavedInferenceTests.test_hardware_results) ... ok
+test_complete_raw_trials (test_robust.RobustProtocolTests.test_complete_raw_trials) ... ok
+test_shapes_are_new_and_disjoint (test_robust.RobustProtocolTests.test_shapes_are_new_and_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.811s
+
+OK

@@ -1,0 +1,28 @@
+{
+  "target": "nvidia",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "shape": [
+    33,
+    67,
+    49
+  ],
+  "precision": "fp16",
+  "strategy": "exhaustive",
+  "predictor": null,
+  "selected": {
+    "id": "C01",
+    "latency_us": 1.3859999598935246,
+    "bm": 16,
+    "bn": 32,
+    "bk": 32,
+    "warps": 4,
+    "stages": 2
+  },
+  "candidates": 12,
+  "setup_ms": 2430.76259100053,
+  "tuning_ms": 3769.754852997721,
+  "independent_latency_us": 1.4169999631121755,
+  "correct": true,
+  "transfers_included": false,
+  "timing_note": "CPU native execution; GPU warm graph sequence. No cross-precision speed ratio."
+}

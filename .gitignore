@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.faculty_qa/
+~$*.docx
+cpu_build/*.so
+cpu_build/cpu_selftest

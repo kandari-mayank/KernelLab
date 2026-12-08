@@ -1,0 +1,68 @@
+/home/<WSL_USER>/.venvs/kernellab/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:307: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+GPU: NVIDIA GeForce RTX 5060 Laptop GPU
+Profile: quick, 4 workloads × 12 configurations
+Timings exclude compilation, input allocation, and host-device transfers.
+Benchmark timings are subject to clock, power, temperature, and system load.
+
+[1/4] A 256×256, B 256×256
+  PyTorch torch.mm latency: 11.41 µs
+  C01: 13.21 µs, max error=0
+  C02: 13.50 µs, max error=0
+  C03: 13.30 µs, max error=0
+  C04: 14.02 µs, max error=0
+  C05: 22.29 µs, max error=0
+  C06: 15.73 µs, max error=0
+  C07: 11.19 µs, max error=0
+  C08: 14.97 µs, max error=0
+  C09: 11.05 µs, max error=0
+  C10: 17.67 µs, max error=0
+  C11: 13.87 µs, max error=0
+  C12: 21.16 µs, max error=0
+
+[2/4] A 512×512, B 512×512
+  PyTorch torch.mm latency: 20.41 µs
+  C01: 41.87 µs, max error=0
+  C02: 23.24 µs, max error=0
+  C03: 22.38 µs, max error=0
+  C04: 23.76 µs, max error=0
+  C05: 17.88 µs, max error=0
+  C06: 25.84 µs, max error=0
+  C07: 26.65 µs, max error=0
+  C08: 26.63 µs, max error=0
+  C09: 20.56 µs, max error=0
+  C10: 28.78 µs, max error=0
+  C11: 20.66 µs, max error=0
+  C12: 33.88 µs, max error=0
+
+[3/4] A 1024×1024, B 1024×1024
+  PyTorch torch.mm latency: 76.96 µs
+  C01: 200.00 µs, max error=0
+  C02: 124.34 µs, max error=0
+  C03: 90.04 µs, max error=0
+  C04: 84.41 µs, max error=0
+  C05: 75.71 µs, max error=0
+  C06: 87.46 µs, max error=0
+  C07: 74.13 µs, max error=0
+  C08: 86.96 µs, max error=0
+  C09: 73.81 µs, max error=0
+  C10: 95.86 µs, max error=0
+  C11: 90.18 µs, max error=0
+  C12: 110.54 µs, max error=0
+
+[4/4] A 512×512, B 512×2048
+  PyTorch torch.mm latency: 42.88 µs
+  C01: 123.34 µs, max error=0
+  C02: 70.59 µs, max error=0
+  C03: 61.90 µs, max error=0
+  C04: 53.01 µs, max error=0
+  C05: 43.70 µs, max error=0
+  C06: 54.83 µs, max error=0
+  C07: 43.33 µs, max error=0
+  C08: 55.12 µs, max error=0
+  C09: 43.99 µs, max error=0
+  C10: 60.87 µs, max error=0
+  C11: 53.08 µs, max error=0
+  C12: 62.72 µs, max error=0
+
+Saved 48 valid measurements to /mnt/d/KernelLab/measurements.csv
